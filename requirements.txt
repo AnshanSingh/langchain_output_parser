@@ -1,0 +1,8 @@
+langchain
+openai
+anthropic
+transformers
+huggingface-hub
+google-generativeai
+huggingface
+dotenv
